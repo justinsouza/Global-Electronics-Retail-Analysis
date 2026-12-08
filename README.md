@@ -13,6 +13,12 @@ I used PostgreSQL to clean and analyze the data, Excel to validate the results a
 
 **Data Source:** [Maven Analytics – Global Electronics Retailer](https://mavenanalytics.io/data-playground/global-electronics-retailer)
 
+## Why I Chose This Project
+
+Growing up playing video games, I've always been fascinated by how electronics and technology have evolved. As I've gotten older, I've become more interested in the business behind these products, including what drives sales, profitability, and customer purchasing decisions.
+
+This project gave me the opportunity to combine my personal interest in technology with my professional experience in sales and marketing and my growing passion for data analytics. I also wanted to challenge myself by completing an end-to-end business intelligence project using SQL, Excel, and Power BI.
+
 ## Interactive Dashboard
 
 - [View Interactive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNDI0MjVjMTgtMGJmZC00Mzc4LTgzNzMtMTIzYzljOWYzYzZmIiwidCI6Ijc0NmQzZTAxLTlkMGYtNDIxOC05ZjQ0LWFhMWY5MzZlZWI2YyJ9)
