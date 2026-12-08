@@ -59,7 +59,7 @@ All financial calculations use product prices and costs in USD.
 
 ## Project Process
 
-### 1. Data Cleaning & Validation — SQL
+### 1. Data Cleaning & Validation - SQL
 
 - Created five database tables and imported the data.
 - Checked for missing values and duplicate records.
@@ -68,7 +68,7 @@ All financial calculations use product prices and costs in USD.
 - Verified that related records matched across tables.
 - Created a SQL view to simplify financial calculations and analysis.
 
-### 2. Exploratory Data Analysis — SQL
+### 2. Exploratory Data Analysis - SQL
 
 - Calculated key performance metrics.
 - Analyzed annual and monthly sales trends.
@@ -76,7 +76,7 @@ All financial calculations use product prices and costs in USD.
 - Evaluated store, country, and sales channel performance.
 - Analyzed customer spending and repeat purchasing behavior.
 
-### 3. Data Analysis & Validation — Excel
+### 3. Data Analysis & Validation - Excel
 
 - Imported cleaned data using Power Query.
 - Combined data from separate tables using lookup functions.
@@ -85,7 +85,7 @@ All financial calculations use product prices and costs in USD.
 - Created charts to communicate findings.
 - Compared Excel results with SQL results to verify accuracy.
 
-### 4. Data Visualization — Power BI
+### 4. Data Visualization - Power BI
 
 - Built a relational data model.
 - Created a date table for time-based analysis.
