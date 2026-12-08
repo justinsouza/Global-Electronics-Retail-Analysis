@@ -1,1 +1,2 @@
-3. Power BI dashboards and visualizations for the Global Electronics Retail Analysis.
+Power BI dashboards and visualizations for the Global Electronics Retail Analysis.
+Full interactive dashboards: https://app.powerbi.com/view?r=eyJrIjoiNDI0MjVjMTgtMGJmZC00Mzc4LTgzNzMtMTIzYzljOWYzYzZmIiwidCI6Ijc0NmQzZTAxLTlkMGYtNDIxOC05ZjQ0LWFhMWY5MzZlZWI2YyJ9
